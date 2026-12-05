@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d25">
+  <title>For My Favourite Person ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div class="background-photo"></div>
+  <div class="stars"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <!-- Floating hearts -->
+  <div class="floating-hearts" aria-hidden="true">
+    <span>♥</span><span>♡</span><span>♥</span>
+    <span>♡</span><span>♥</span><span>♡</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="topbar">
+    <a class="brand" href="#home">♡ <span>OUR LITTLE UNIVERSE</span></a>
+    <a class="nav-link" href="#memories">Our memories</a>
+  </nav>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow">
+          <span class="tiny-heart">♥</span>
+          A little surprise, made with love
+        </p>
+
+        <h1>
+          Happy Birthday,<br>
+          <em>my favourite human.</em>
+        </h1>
+
+        <p class="hero-sub">
+          December 26 is special because the world got you…
+          and I got my forever person.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#letter">
+            Open your surprise <span>↗</span>
+          </a>
+
+          <a class="button ghost" href="#memories">
+            See our memories
+          </a>
+        </div>
+
+        <div class="date-note">
+          <span class="date-icon">✦</span>
+          <span>
+            <b>26 DECEMBER</b>
+            <small>Your day. Our story.</small>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+
+        
+<div class="photo-frame main-photo" id="mainPhoto">
+  <img
+    src="assets/couple-main.jpg"
+    alt="Our favourite photo"
+    onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');"
+  >
+  <div class="placeholder-text">
+    Add your<br>favourite photo here ♡
+  </div>
+</div>
+
+<!-- Full screen image popup -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="closeLightbox" aria-label="Close">×</button>
+  <img src="assets/couple-main.jpg" alt="Our beautiful memory" id="lightboxImage">
+  <p>My favourite person, my favourite memory ❤️</p>
+</div>
+
+
+        <div class="floating-note note-top">
+          you + me <span>∞</span>
+        </div>
+
+        <div class="floating-note note-bottom">
+          My safest place ♡
+        </div>
+
+        <span class="sparkle s1">✦</span>
+        <span class="sparkle s2">✧</span>
+        <span class="sparkle s3">✦</span>
+      </div>
+
+      <a class="scroll-hint" href="#countdown">
+        SCROLL TO FEEL THE LOVE ↓
+      </a>
+
+    </section>
+
+    <!-- COUNTDOWN SECTION -->
+    <section class="countdown-section section" id="countdown">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">The special day is coming</p>
+
+        <h2>
+          Counting every moment<br>
+          until <em>your birthday.</em>
+        </h2>
+
+        <p class="section-desc">
+          Every second brings us closer to celebrating you! ❤️
+        </p>
+      </div>
+
+      <div class="countdown-container reveal">
+
+        <div class="count-box">
+          <div class="count-number" id="days">00</div>
+          <span>DAYS</span>
+        </div>
+
+        <div class="count-separator">:</div>
+
+        <div class="count-box">
+          <div class="count-number" id="hours">00</div>
+          <span>HOURS</span>
+        </div>
+
+        <div class="count-separator">:</div>
+
+        <div class="count-box">
+          <div class="count-number" id="minutes">00</div>
+          <span>MINUTES</span>
+        </div>
+
+        <div class="count-separator">:</div>
+
+        <div class="count-box">
+          <div class="count-number" id="seconds">00</div>
+          <span>SECONDS</span>
+        </div>
+
+      </div>
+
+      <p class="countdown-message" id="countdownMessage">
+        A special day for my most special person ♡
+      </p>
+
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="letter-section section" id="letter">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">A message from my heart</p>
+
+        <h2>
+          To the one who makes<br>
+          <em>ordinary days magical.</em>
+        </h2>
+      </div>
+
+      <article class="letter-card reveal">
+
+        <div class="letter-stamp">♡</div>
+
+        <p class="handwritten">My love,</p>
+
+        <p>
+          Happy birthday to the person who makes my world brighter
+          just by being in it. Thank you for every smile, every
+          little moment, every laugh, and for being my partner
+          through it all.
+        </p>
+
+        <p>
+          I may not say it every day, but I feel lucky to do life
+          with you. I hope this new year brings you all the happiness
+          you deserve, dreams that come true, good health, and
+          countless reasons to smile.
+        </p>
+
+        <p>
+          Whatever life brings, I want to keep choosing you,
+          cheering for you, and making beautiful memories with you.
+        </p>
+
+        <p class="signoff">Forever yours, <span>♡</span></p>
+
+      </article>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="memories-section section" id="memories">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">Little moments, big feelings</p>
+
+        <h2>
+          Our favourite <em>chapters.</em>
+        </h2>
+
+        <p class="section-desc">
+          A few snapshots of a story I never want to stop living.
+        </p>
+      </div>
+
+      <div class="memory-grid">
+
+        <figure class="memory-card tall reveal">
+          <img src="assets/memory-2.jpg" alt="Our memory one"
+            onerror="this.style.display='none'; this.parentElement.classList.add('empty-photo');">
+          <figcaption><span>01</span> My favourite smile</figcaption>
+        </figure>
+
+        <figure class="memory-card reveal">
+          <img src="assets/memory-1.jpg" alt="Our memory two"
+            onerror="this.style.display='none'; this.parentElement.classList.add('empty-photo');">
+          <figcaption><span>02</span> Us, being us</figcaption>
+        </figure>
+
+        <figure class="memory-card reveal">
+          <img src="assets/memory-3.jpg" alt="Our memory three"
+            onerror="this.style.display='none'; this.parentElement.classList.add('empty-photo');">
+          <figcaption><span>03</span> A day to remember</figcaption>
+        </figure>
+
+      </div>
+
+      <p class="photo-tip">
+        <!-- ♡ Add your beautiful pictures inside the assets folder. -->
+      </p>
+
+    </section>
+
+    <!-- REASONS -->
+    <section class="reasons-section section">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">Just in case you forget</p>
+
+        <h2>Reasons I love <em>you.</em></h2>
+      </div>
+
+      <div class="reasons-grid">
+
+        <div class="reason reveal">
+          <span>01</span>
+          <h3>Your heart</h3>
+          <p>The way you care makes everything feel warmer.</p>
+        </div>
+
+        <div class="reason reveal">
+          <span>02</span>
+          <h3>Your smile</h3>
+          <p>One smile from you can turn my whole day around.</p>
+        </div>
+
+        <div class="reason reveal">
+          <span>03</span>
+          <h3>Your support</h3>
+          <p>You make me feel that we can handle anything together.</p>
+        </div>
+
+        <div class="reason reveal">
+          <span>04</span>
+          <h3>Simply you</h3>
+          <p>Not for one big reason. For a million little ones.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="final-section section reveal">
+
+      <div class="final-heart">♥</div>
+
+      <p class="eyebrow">One last thing…</p>
+
+      <h2>
+        My favourite place<br>
+        will always be <em>beside you.</em>
+      </h2>
+
+      <p>
+        Here's to another year of love, laughter, adventures and us.
+      </p>
+
+     <button class="button primary" id="celebrateBtn">
+  🎂 Make a Birthday Wish
+</button>
+
+<!-- Birthday Cake Surprise -->
+<div class="cake-popup" id="cakePopup">
+  <div class="cake-card">
+
+    <button class="cake-close" id="cakeClose">×</button>
+
+    <p class="cake-eyebrow">A SPECIAL MOMENT FOR YOU</p>
+
+    <h2>Make a Wish, My Love! ❤️</h2>
+
+    <p class="cake-subtitle">
+      Close your eyes and wish for something beautiful...
+    </p>
+
+    <!-- Cake -->
+    <div class="cake-scene">
+
+      <div class="candles">
+        <div class="candle">
+          <div class="flame"></div>
+          <div class="wick"></div>
+        </div>
+
+        <div class="candle">
+          <div class="flame"></div>
+          <div class="wick"></div>
+        </div>
+
+        <div class="candle">
+          <div class="flame"></div>
+          <div class="wick"></div>
+        </div>
+      </div>
+
+      <div class="cake-top"></div>
+      <div class="cake-body">
+        <div class="cake-icing"></div>
+        <div class="cake-decoration">♡　♡　♡</div>
+      </div>
+
+      <div class="cake-plate"></div>
+
+    </div>
+
+    <p class="blow-instruction" id="blowInstruction">
+      ✨ Tap below to blow out your candles!
+    </p>
+
+    <button class="blow-button" id="blowButton">
+      💨 Blow the Candles
+    </button>
+
+    <div class="birthday-result" id="birthdayResult">
+      <h1>Happy Birthday! ❤️</h1>
+      <p>
+        Your wishes deserve to come true.<br>
+        And my favourite wish is having you in my life.
+      </p>
+      <h2>My Favourite Story Is OURS. 💕</h2>
+      <div class="cake-hearts">♥　♡　♥　♡　♥</div>
+    </div>
+
+  </div>
+</div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    Made with all my love <span>♥</span> · 26.12
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
